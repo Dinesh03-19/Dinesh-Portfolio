@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dinesh R | Premium Personal Portfolio | Full Stack Developer, AI & ML Enthusiast, and Software Engineer. B.Tech Information Technology Student @ SNSCE.">
+    <meta name="author" content="Dinesh R">
+    
+    <!-- OpenGraph Meta Tags -->
+    <meta property="og:title" content="Dinesh R | Portfolio">
+    <meta property="og:description" content="Full Stack Developer, Software Engineer, and AI/ML Enthusiast. B.Tech IT @ SNSCE. Rebuilding web products with clean code.">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://github.com/Dinesh03-19">
+    <meta property="og:image" content="img/hero.jpeg">
+    
+    <title>Dinesh R | Premium Portfolio | Full Stack Developer & Software Engineer</title>
+    
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Structured Schema.org JSON-LD Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dinesh R",
+      "jobTitle": "Full Stack Developer & Software Engineer",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "SNS College of Engineering"
+      },
+      "url": "https://github.com/Dinesh03-19",
+      "sameAs": [
+        "https://github.com/Dinesh03-19",
+        "https://www.linkedin.com/in/dinesh-r-ak/",
+        "https://leetcode.com/u/DINESH_1906/"
+      ],
+      "email": "rd524344@gmail.com",
+      "telephone": "+919445801857"
+    }
+    </script>
+</head>
+<body class="main-content">
+    <!-- Interactive Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Page Transition Curtain Wipe -->
+    <div class="page-curtain"></div>
+
+    <header class="container header active" id="home">
+        <div class="header-content">
+            <div class="left-header">
+                <div class="h-shape"></div>
+                <div class="image">
+                    <img src="img/hero.jpeg" alt="Dinesh R Hero Profile">
+                </div>
+            </div>
+            <div class="right-header">
+                <h1 class="name">
+                    Hi, I'm <span>Dinesh R.</span><br>
+                    I'm a <span id="typing-text"></span><span class="typing-cursor">|</span>
+                </h1>
+                <p>
+                    I'm a passionate Full Stack Developer, Software Engineer, and AI & Machine Learning Enthusiast. Currently pursuing B.Tech in Information Technology at SNS College of Engineering (2024–2028). I love engineering secure, scalable backend architectures and designing pixel-perfect, responsive UI experiences.
+                </p>
+                <div class="header-social-row">
+                    <a href="https://github.com/Dinesh03-19" target="_blank" class="social-chip" id="github-link"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/dinesh-r-ak/" target="_blank" class="social-chip" id="linkedin-link"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    <a href="https://leetcode.com/u/DINESH_1906/" target="_blank" class="social-chip" id="leetcode-link"><i class="fas fa-code"></i> LeetCode</a>
+                </div>
+                <div class="btn-con">
+                    <a href="#" class="main-btn" id="resume-download-btn">
+                        <span class="btn-text">Download CV</span>
+                        <span class="btn-icon"><i class="fas fa-download"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section class="container about" id="about">
+            <div class="main-title">
+                <h2>About <span>me</span><span class="bg-text">my stats</span></h2>
+            </div>
+            <div class="about-container">
+                <div class="left-about">
+                    <h4>Professional Bio</h4>
+                    <p>
+                        I am a dedicated software engineering student with a deep interest in Full Stack Web Development and AI/ML integrations. I enjoy coding clean backend architectures, implementing AI model endpoints, and developing interactive graphical user interfaces. My skill set spans modern JavaScript/TypeScript libraries, Python frameworks, API security, and database modeling.
+                    </p>
+                    <p>
+                        With a proactive mindset for data structures and clean code practices, my career target is securing a Software Development Engineer role within a top-tier product-based enterprise where I can solve high-impact, real-world problems.
+                    </p>
+                    <div class="btn-con">
+                        <a href="#" class="main-btn" id="about-resume-btn">
+                            <span class="btn-text">Download CV</span>
+                            <span class="btn-icon"><i class="fas fa-download"></i></span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Premium Bento Grid Stats -->
+                <div class="right-about bento-grid">
+                    <!-- Card 1: Completed Projects -->
+                    <div class="about-item bento-card card-projects" data-tilt>
+                        <div class="bento-card-inner abt-text">
+                            <p class="large-text">6+</p>
+                            <p class="small-text">Real <br /> Projects</p>
+                        </div>
+                    </div>
+                    <!-- Card 2: GitHub Style Commits Grid -->
+                    <div class="about-item bento-card card-graph" data-tilt>
+                        <div class="bento-card-inner abt-text">
+                            <h5 class="bento-title">GitHub Contribution Style</h5>
+                            <div class="github-contribution-grid">
+                                <div class="contrib-col"><span class="level-0"></span><span class="level-1"></span><span class="level-2"></span><span class="level-0"></span></div>
+                                <div class="contrib-col"><span class="level-1"></span><span class="level-3"></span><span class="level-0"></span><span class="level-2"></span></div>
+                                <div class="contrib-col"><span class="level-2"></span><span class="level-0"></span><span class="level-1"></span><span class="level-3"></span></div>
+                                <div class="contrib-col"><span class="level-0"></span><span class="level-2"></span><span class="level-4"></span><span class="level-1"></span></div>
+                                <div class="contrib-col"><span class="level-3"></span><span class="level-1"></span><span class="level-0"></span><span class="level-2"></span></div>
+                                <div class="contrib-col"><span class="level-1"></span><span class="level-0"></span><span class="level-3"></span><span class="level-4"></span></div>
+                                <div class="contrib-col"><span class="level-2"></span><span class="level-4"></span><span class="level-1"></span><span class="level-0"></span></div>
+                                <div class="contrib-col"><span class="level-0"></span><span class="level-2"></span><span class="level-2"></span><span class="level-3"></span></div>
+                                <div class="contrib-col"><span class="level-1"></span><span class="level-1"></span><span class="level-3"></span><span class="level-4"></span></div>
+                                <div class="contrib-col"><span class="level-2"></span><span class="level-0"></span><span class="level-4"></span><span class="level-1"></span></div>
+                            </div>
+                            <p class="small-text">Active Commits Calendar</p>
+                        </div>
+                    </div>
+                    <!-- Card 3: Orbit Focus Wheel -->
+                    <div class="about-item bento-card card-tech-wheel" data-tilt>
+                        <div class="bento-card-inner abt-text">
+                            <h5 class="bento-title">Current Focus</h5>
+                            <div class="tech-wheel-container">
+                                <div class="tech-wheel-icon react-icon"><i class="fab fa-react"></i></div>
+                                <div class="tech-wheel-icon node-icon"><i class="fab fa-node-js"></i></div>
+                                <div class="tech-wheel-icon python-icon"><i class="fab fa-python"></i></div>
+                                <div class="tech-wheel-icon js-icon"><i class="fab fa-js-square"></i></div>
+                            </div>
+                            <p class="small-text wheel-desc">Fullstack & ML</p>
+                        </div>
+                    </div>
+                    <!-- Card 4: Academic Standing -->
+                    <div class="about-item bento-card card-experience" data-tilt>
+                        <div class="bento-card-inner abt-text">
+                            <p class="large-text">SNSCE</p>
+                            <p class="small-text">B.Tech IT <br /> 2024 - 2028</p>
+                        </div>
+                    </div>
+                    <!-- Card 5: Users/Reach -->
+                    <div class="about-item bento-card card-users" data-tilt>
+                        <div class="bento-card-inner abt-text">
+                            <p class="large-text">100%</p>
+                            <p class="small-text">Commitment <br /> & Drive</p>
+                        </div>
+                    </div>
+                    <!-- Card 6: Performance benchmark -->
+                    <div class="about-item bento-card card-reviews" data-tilt>
+                        <div class="bento-card-inner abt-text">
+                            <p class="large-text">150+</p>
+                            <p class="small-text">LeetCode <br /> Solved</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Section -->
+            <div class="about-services">
+                <h4 class="stat-title">What I Offer</h4>
+                <div class="services-grid">
+                    <div class="service-card" data-tilt>
+                        <i class="fas fa-code"></i>
+                        <h5>Full Stack Web Apps</h5>
+                        <p>Constructing scalable React frontends coupled with secure Express/Node RESTful services and clean database schemas.</p>
+                    </div>
+                    <div class="service-card" data-tilt>
+                        <i class="fas fa-brain"></i>
+                        <h5>AI & ML Integrations</h5>
+                        <p>Designing analytical pipelines, vision modules, and intelligence algorithms with Python, OpenCV, and TensorFlow.</p>
+                    </div>
+                    <div class="service-card" data-tilt>
+                        <i class="fas fa-server"></i>
+                        <h5>API Engineering</h5>
+                        <p>Architecting highly responsive, secure JSON APIs using FastAPI and Node.js for modular services integrations.</p>
+                    </div>
+                    <div class="service-card" data-tilt>
+                        <i class="fas fa-pencil-ruler"></i>
+                        <h5>UI/UX Implementations</h5>
+                        <p>Deploying interactive web layouts featuring glassmorphism, responsive cards, and micro-animations.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Skills Filtering Panel -->
+            <div class="about-stats">
+                <h4 class="stat-title">My Skills</h4>
+                
+                <div class="skills-filters">
+                    <button class="skills-filter-btn active-filter" data-filter="all">All Tech</button>
+                    <button class="skills-filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="skills-filter-btn" data-filter="backend">Backend & DB</button>
+                    <button class="skills-filter-btn" data-filter="languages">Languages</button>
+                    <button class="skills-filter-btn" data-filter="tools">Tools</button>
+                </div>
+
+                <div class="progress-bars">
+                    <div class="progress-bar-wrapper" data-category="frontend">
+                        <div class="progress-bar">
+                            <p class="prog-title">HTML5</p>
+                            <div class="progress-con">
+                                <p class="prog-text">85%</p>
+                                <div class="progress">
+                                    <span class="html" data-progress="85%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="frontend">
+                        <div class="progress-bar">
+                            <p class="prog-title">CSS3 & SCSS</p>
+                            <div class="progress-con">
+                                <p class="prog-text">90%</p>
+                                <div class="progress">
+                                    <span class="css" data-progress="90%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="frontend languages">
+                        <div class="progress-bar">
+                            <p class="prog-title">JavaScript</p>
+                            <div class="progress-con">
+                                <p class="prog-text">85%</p>
+                                <div class="progress">
+                                    <span class="js" data-progress="85%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="frontend">
+                        <div class="progress-bar">
+                            <p class="prog-title">React</p>
+                            <div class="progress-con">
+                                <p class="prog-text">80%</p>
+                                <div class="progress">
+                                    <span class="react" data-progress="80%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="frontend">
+                        <div class="progress-bar">
+                            <p class="prog-title">Bootstrap</p>
+                            <div class="progress-con">
+                                <p class="prog-text">85%</p>
+                                <div class="progress">
+                                    <span class="bootstrap" data-progress="85%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="backend">
+                        <div class="progress-bar">
+                            <p class="prog-title">NodeJS & ExpressJS</p>
+                            <div class="progress-con">
+                                <p class="prog-text">85%</p>
+                                <div class="progress">
+                                    <span class="node" data-progress="85%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="backend">
+                        <div class="progress-bar">
+                            <p class="prog-title">FastAPI</p>
+                            <div class="progress-con">
+                                <p class="prog-text">75%</p>
+                                <div class="progress">
+                                    <span class="fastapi" data-progress="75%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="backend">
+                        <div class="progress-bar">
+                            <p class="prog-title">MongoDB & MySQL</p>
+                            <div class="progress-con">
+                                <p class="prog-text">85%</p>
+                                <div class="progress">
+                                    <span class="db" data-progress="85%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="languages">
+                        <div class="progress-bar">
+                            <p class="prog-title">Python</p>
+                            <div class="progress-con">
+                                <p class="prog-text">80%</p>
+                                <div class="progress">
+                                    <span class="python" data-progress="80%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="languages">
+                        <div class="progress-bar">
+                            <p class="prog-title">Java</p>
+                            <div class="progress-con">
+                                <p class="prog-text">75%</p>
+                                <div class="progress">
+                                    <span class="java" data-progress="75%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="tools">
+                        <div class="progress-bar">
+                            <p class="prog-title">Git & GitHub</p>
+                            <div class="progress-con">
+                                <p class="prog-text">95%</p>
+                                <div class="progress">
+                                    <span class="git" data-progress="95%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="tools">
+                        <div class="progress-bar">
+                            <p class="prog-title">Docker</p>
+                            <div class="progress-con">
+                                <p class="prog-text">65%</p>
+                                <div class="progress">
+                                    <span class="docker" data-progress="65%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper" data-category="tools">
+                        <div class="progress-bar">
+                            <p class="prog-title">VS Code & Postman</p>
+                            <div class="progress-con">
+                                <p class="prog-text">90%</p>
+                                <div class="progress">
+                                    <span class="tools" data-progress="90%" style="width: 0%"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education / Credentials Section -->
+            <div class="about-education">
+                <h4 class="stat-title">Education</h4>
+                <div class="edu-grid">
+                    <div class="edu-card" data-tilt>
+                        <span class="edu-year">2024 - 2028</span>
+                        <h5>B.Tech Information Technology</h5>
+                        <p class="edu-inst">SNS College of Engineering</p>
+                        <p class="edu-details">Coimbatore, Tamil Nadu. Deep study of Computer Networks, Operating Systems, Algorithm Engineering, and Systems Architectures.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Gallery -->
+            <div class="about-certs">
+                <h4 class="stat-title">Professional Certifications</h4>
+                <div class="certs-grid">
+                    <div class="cert-card" data-tilt>
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>Oracle Java SE</h5>
+                        <p>Certified Associate Java foundations.</p>
+                    </div>
+                    <div class="cert-card" data-tilt>
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>IBM Cloud</h5>
+                        <p>Certified Cloud Application Developer.</p>
+                    </div>
+                    <div class="cert-card" data-tilt>
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>NASSCOM FutureSkills</h5>
+                        <p>Emerging Technology Competency Credentials.</p>
+                    </div>
+                    <div class="cert-card" data-tilt>
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>Python for Everybody</h5>
+                        <p>University of Michigan Specialization certificate.</p>
+                    </div>
+                    <div class="cert-card" data-tilt>
+                        <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>AI Course</h5>
+                        <p>Applied Artificial Intelligence fundamentals certification.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Timeline Section -->
+            <h4 class="stat-title">My Journey</h4>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <p class="tl-duration">2024</p>
+                    <h5>Started B.Tech IT<span> - SNSCE</span></h5>
+                    <p>
+                        Initiated university degree in B.Tech Information Technology. Began focusing on fundamental computer science principles, hardware, and engineering structures.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <p class="tl-duration">2025</p>
+                    <h5>Milestones Accomplished<span> - Core Development</span></h5>
+                    <p>
+                        Mastered Python programming structures. Developed and launched the interactive Quiz App with dynamic scoring, and constructed "Meal Mate" (Food recommendation system using a smart tokens feature).
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <p class="tl-duration">2026</p>
+                    <h5>Advanced Engineering & SDE Focus<span> - present</span></h5>
+                    <p>
+                        Built the AI ATS-Friendly Resume Builder, Medicine Quality Monitoring System (image recognition model with OpenCV/TensorFlow), and the full-scale AI Hospital Administration Copilot platform. Actively preparing for interviews at product-based companies.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Portfolio Projects Section -->
+        <section class="container" id="portfolio">
+            <div class="main-title">
+                <h2>My <span>Portfolio</span><span class="bg-text">My Work</span></h2>
+            </div>
+            <p class="port-text">
+                Here is some of my core software work across Web Development and Artificial Intelligence.
+            </p>
+            
+            <div class="portfolio-filters">
+                <button class="portfolio-filter-btn active-filter" data-filter="all">All Projects</button>
+                <button class="portfolio-filter-btn" data-filter="web">Web Dev</button>
+                <button class="portfolio-filter-btn" data-filter="aiml">AIML / Python</button>
+            </div>
+
+            <div class="portfolios">
+                <!-- Project 1: AI Hospital Copilot -->
+                <div class="portfolio-item" data-category="web aiml" data-id="hospital-copilot">
+                    <div class="image">
+                        <img src="img/port1.jpg" alt="AI Hospital Copilot screenshot">
+                    </div>
+                    <div class="hover-items">
+                        <h3>AI Hospital Copilot</h3>
+                        <p class="hover-desc">Clinical dashboard automating appointment schedules, patient EHR, billing, and AI bots.</p>
+                        <div class="hover-actions">
+                            <button class="view-details-btn">View Details</button>
+                            <div class="icons">
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Medicine Quality Monitoring -->
+                <div class="portfolio-item" data-category="web aiml" data-id="medicine-quality">
+                    <div class="image">
+                        <img src="img/port2.jpg" alt="Medicine Quality Monitoring screenshot">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Medicine Quality System</h3>
+                        <p class="hover-desc">Computer vision verification inspects medicine defects, expiry data, storage info, and details.</p>
+                        <div class="hover-actions">
+                            <button class="view-details-btn">View Details</button>
+                            <div class="icons">
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Online Testing & Monitoring of Medicines -->
+                <div class="portfolio-item" data-category="web aiml" data-id="online-medicine">
+                    <div class="image">
+                        <img src="img/port3.jpg" alt="Online Medicine Testing screenshot">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Medicine Quality Monitor</h3>
+                        <p class="hover-desc">IoT web app evaluating medicine quality, inventory metrics, and decay rates using AI.</p>
+                        <div class="hover-actions">
+                            <button class="view-details-btn">View Details</button>
+                            <div class="icons">
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4: ATS Friendly Resume Builder -->
+                <div class="portfolio-item" data-category="web aiml" data-id="ats-resume">
+                    <div class="image">
+                        <img src="img/port4.jpg" alt="ATS Resume Builder screenshot">
+                    </div>
+                    <div class="hover-items">
+                        <h3>ATS Resume Builder</h3>
+                        <p class="hover-desc">AI generator scanning resume keywords to output ATS score-optimized formats.</p>
+                        <div class="hover-actions">
+                            <button class="view-details-btn">View Details</button>
+                            <div class="icons">
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5: Meal Mate -->
+                <div class="portfolio-item" data-category="web aiml" data-id="meal-mate">
+                    <div class="image">
+                        <img src="img/port5.jpg" alt="Meal Mate screenshot">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Meal Mate</h3>
+                        <p class="hover-desc">Food recommendations engine with a smart digital queue tokens distribution feature.</p>
+                        <div class="hover-actions">
+                            <button class="view-details-btn">View Details</button>
+                            <div class="icons">
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6: Quiz App -->
+                <div class="portfolio-item" data-category="web" data-id="quiz-app">
+                    <div class="image">
+                        <img src="img/port7.jpg" alt="Quiz App screenshot">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Interactive Quiz App</h3>
+                        <p class="hover-desc">Interactive quiz application with timers, score evaluation, and responsive widgets.</p>
+                        <div class="hover-actions">
+                            <button class="view-details-btn">View Details</button>
+                            <div class="icons">
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fab fa-github"></i></a>
+                                <a href="https://github.com/Dinesh03-19" class="icon" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Technical Blogs Section -->
+        <section class="container" id="blogs">
+            <div class="blogs-content">
+                <div class="main-title">
+                    <h2>My <span>Blogs</span><span class="bg-text">My Blogs</span></h2>
+                </div>
+                
+                <div class="blog-search-con">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="blog-search" placeholder="Search blog articles...">
+                    </div>
+                </div>
+
+                <div class="blogs">
+                    <div class="blog" data-id="hospital-copilot-arch">
+                        <img src="img/port6.jpg" alt="Hospital Copilot Architecture">
+                        <div class="blog-text">
+                            <h4>Building the AI Hospital Copilot: Architectural Insights</h4>
+                            <p>
+                                An inspection of linking React.js UI modules to high-speed FastAPI routers and MongoDB schemas securely under CORS.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="blog" data-id="ai-medicine-opencv">
+                        <img src="img/blog1.jpg" alt="Medicine Verification OpenCV">
+                        <div class="blog-text">
+                            <h4>Deep Dive: AI Medicine Verification using OpenCV & TensorFlow</h4>
+                            <p>
+                                Inspecting edge detection filters, contour scans, and convolution matrices in drug quality analysis pipelines.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="blog" data-id="ats-parser-engineering">
+                        <img src="img/blog2.jpg" alt="ATS Resume Engineering">
+                        <div class="blog-text">
+                            <h4>Designing ATS-Friendly Document Parsers</h4>
+                            <p>
+                                How resumes are scanned by automated text engines, and how to program parser checks in Node.js/Python.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="blog" data-id="web-performance-optimizations">
+                        <img src="img/blog3.jpg" alt="Web Performance">
+                        <div class="blog-text">
+                            <h4>Optimizing Web Application State and Asset Loading</h4>
+                            <p>
+                                Core practices regarding layout shift (CLS), CSS compiling metrics, image format choices, and lazy load triggers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="container contact" id="contact">
+            <div class="contact-container">
+                <div class="main-title">
+                    <h2>Contact <span>Me</span><span class="bg-text">Contact</span></h2>
+                </div>
+                <div class="contact-content-con">
+                    <div class="left-contact">
+                        <h4>Contact Information</h4>
+                        <p>
+                            I would love to connect and discuss opportunities, SDE projects, or technical integrations. Feel free to contact me using the details below:
+                        </p>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Location</span>
+                                </div>
+                                <p>: Tamil Nadu, India</p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email</span>
+                                </div>
+                                <p>: rd524344@gmail.com</p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                    <span>College</span>
+                                </div>
+                                <p>: SNS College of Engineering</p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>Mobile</span>
+                                </div>
+                                <p>: +91 9445801857</p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-globe"></i>
+                                    <span>Languages</span>
+                                </div>
+                                <p>: English, Tamil</p>
+                            </div>
+                        </div>
+                        <div class="contact-icons">
+                            <div class="contact-icon">
+                                <a href="https://www.linkedin.com/in/dinesh-r-ak/" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://github.com/Dinesh03-19" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://leetcode.com/u/DINESH_1906/" target="_blank">
+                                    <i class="fas fa-code"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-contact">
+                        <form id="contact-form" class="contact-form">
+                            <div class="input-control i-c-2">
+                                <input type="text" id="form-name" required placeholder="YOUR NAME">
+                                <input type="email" id="form-email" required placeholder="YOUR EMAIL">
+                            </div>
+                            <div class="input-control">
+                                <input type="text" id="form-subject" required placeholder="ENTER SUBJECT">
+                            </div>
+                            <div class="input-control">
+                                <textarea name="message" id="form-message" cols="15" rows="8" placeholder="Message Here..." required></textarea>
+                            </div>
+                            <div class="submit-btn">
+                                <button type="submit" class="main-btn btn-submit" id="form-submit-btn">
+                                    <span class="btn-text">Send Message</span>
+                                    <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="footer">
+        <p>Designed & Developed with <i class="fas fa-heart" style="color: var(--color-secondary);"></i> by <span>Dinesh R</span></p>
+        <p>© 2026. B.Tech Information Technology Student @ SNSCE. All Rights Reserved.</p>
+        <div class="footer-socials">
+            <a href="https://github.com/Dinesh03-19" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/dinesh-r-ak/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://leetcode.com/u/DINESH_1906/" target="_blank"><i class="fas fa-code"></i></a>
+        </div>
+    </footer>
+
+    <!-- Side Navigation Controls -->
+    <div class="controls">
+        <div class="control active-btn" data-id="home">
+            <i class="fas fa-home"></i>
+        </div>
+        <div class="control" data-id="about">
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="control" data-id="portfolio">
+            <i class="fas fa-briefcase"></i>
+        </div>
+        <div class="control" data-id="blogs">
+            <i class="far fa-newspaper"></i>
+        </div>
+        <div class="control" data-id="contact">
+            <i class="fas fa-envelope-open"></i>
+        </div>
+    </div>
+    
+    <!-- Theme Toggle Adjust Button -->
+    <div class="theme-btn">
+        <i class="fas fa-adjust"></i>
+    </div>
+
+    <!-- Interactive Glass Details Modals -->
+    <div class="modal" id="details-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <!-- Content gets injected dynamically by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Toast Notification Wrapper -->
+    <div id="toast-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5IfW9DZFU3Fw3EXP16RIgt+E8R315KrIa57liVY54kbq5/k47AHuf7ADGsLtL6ESgIP9mVZ1A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="app.js"></script>
+</body>
+</html>
